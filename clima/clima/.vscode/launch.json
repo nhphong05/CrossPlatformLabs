@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+    {
+      "name": "Clima",
+      "request": "launch",
+      "type": "dart",
+      "toolArgs": [
+        "--dart-define=OPENWEATHER_API_KEY=${input:openweatherApiKey}"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "openweatherApiKey",
+      "type": "promptString",
+      "description": "OpenWeatherMap API key",
+      "password": true
+    }
+  ]
+}
